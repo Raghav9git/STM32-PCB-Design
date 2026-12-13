@@ -19,7 +19,7 @@ The design is based on the **STM32F103C8Tx** microcontroller and follows hardwar
 - Custom STM32F103C8Tx-based development board.
 - USB Micro-B interface for USB connectivity and power input.
 - AMS1117-3.3 voltage regulator for onboard 3.3V power generation.
-- External 8 MHz crystal oscillator circuit.
+- External 16 MHz crystal oscillator circuit.
 - Dedicated reset and BOOT0 configuration circuitry.
 - SWD interface for programming and debugging.
 - UART interface for serial communication.
@@ -61,7 +61,7 @@ The microcontroller circuit includes the necessary power, clock, reset, and comm
 | Microcontroller | STM32F103C8Tx |
 | MCU Architecture | ARM Cortex-M3 |
 | Operating Voltage | 3.3V |
-| External Clock | 8 MHz Crystal |
+| External Clock | 16 MHz Crystal |
 | Programming Interface | SWD |
 | USB Interface | USB Micro-B |
 
@@ -77,7 +77,7 @@ The design includes:
 
 ### Crystal Oscillator
 
-An external 8 MHz crystal oscillator provides the clock reference for the microcontroller.
+An external 16 MHz crystal oscillator provides the clock reference for the microcontroller.
 
 The oscillator circuit includes two 10pF load capacitors connected between the crystal terminals and ground.
 
@@ -129,7 +129,7 @@ It includes:
 - Ferrite bead (FB1).
 - 10nF capacitor.
 - 1µF capacitor.
-- 10µF capacitor.
+- 1µF capacitor
 
 This provides additional filtering for the microcontroller's analog supply.
 
@@ -245,6 +245,6 @@ The manufacturing package covers the following file categories:
 
 The generated fabrication files can be provided to PCB manufacturing services such as JLCPCB or PCBWay.
 
-**Manufacturing files should be maintained in a separate directory within the project repository.**
+**Manufacturing files is maintained in a separate directory within the project repository.**
 
 ---
